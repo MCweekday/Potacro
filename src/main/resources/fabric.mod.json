@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "sowing",
+  "version": "${version}",
+  "name": "Sowing",
+  "description": "Potato planting helper: highlights empty farmland, plants continuously while use is held, refills potatoes from the inventory, and runs /sellall POTATO when the inventory is full (can be turned off). Client-side.",
+  "authors": [],
+  "contact": {},
+  "license": "All Rights Reserved",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.potacro.sowing.SowingClient"],
+    "modmenu": ["dev.potacro.sowing.SowingModMenu"]
+  },
+  "mixins": ["sowing.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "fabric-api": "*",
+    "minecraft": ">=1.20.1 <=1.20.4",
+    "java": ">=17"
+  }
+}
